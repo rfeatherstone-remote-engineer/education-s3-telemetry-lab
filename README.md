@@ -1,9 +1,10 @@
-# Education & Pediatric Clinical S3 Telemetry & Self-Healing Lab
+# Education S3 Telemetry & Compliance Lab
+[![Telemetry & PII Guard CI](https://github.com{REPO}/actions/workflows/ci.yml/badge.svg)](https://github.com{REPO}/actions/workflows/ci.yml)
 
-Zero-dependency Python 3.12 (`stdlib`-only) PII/SSID sanitizer, posture telemetry, and bounded self-healing lab paired with `ferpa-s3-golden-path`.
+**Ohio-first (`us-east-2`) SRE telemetry, PII leak containment, and 72-hour breach SLA automation** aligned with FERPA, IDEA, Ohio SB 29, ORC § 1347.12, and SDPC NDPA v1.0.
 
-| Control | Standard | Runbook |
-| :--- | :--- | :--- |
-| **In-Memory PII / SSID / DOB Purge** | FERPA / COPPA / Ohio SB 29 | `RB-001` |
-| **99.95% SLO & p95 < 2.0s Guard** | IDEA / Medicaid MSP | `RB-002` |
-| **Anti-ClickOps & WORM Drift Guard** | ORC 3319.321 / OAC 5160-35 | `RB-003` |
+## Architecture & Runbooks
+- `core/`: 99.95% uptime & p95 < 2.0s SLO evaluator (`RB-002`).
+- `detections/`: Zero-PII/SSID/DOB regex & drift guard (`RB-001`, `RB-003`).
+- `compliance/`: Automated 72h postmortem & NDPA evidence builder.
+- `tests/`: 500-case synthetic PII validation suite.

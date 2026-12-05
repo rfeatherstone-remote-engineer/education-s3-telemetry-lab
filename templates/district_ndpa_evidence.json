@@ -1,0 +1,8 @@
+{
+  "framework": "Ohio TEC / SDPC NDPA v1.0",
+  "region": "us-east-2",
+  "pii_at_rest": false,
+  "worm_retention_days": 2555,
+  "breach_sla_hours": 72,
+  "ai_training_on_student_data": false
+}
