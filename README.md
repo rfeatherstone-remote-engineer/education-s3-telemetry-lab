@@ -1,5 +1,5 @@
 # Education S3 Telemetry & Compliance Lab
-[![Telemetry & PII Guard CI](https://github.com{REPO}/actions/workflows/ci.yml/badge.svg)](https://github.com{REPO}/actions/workflows/ci.yml)
+[![Telemetry & PII Guard CI](https://github.com/actions/workflows/ci.yml/badge.svg)](https://github.com/actions/workflows/ci.yml)
 
 **Ohio-first (`us-east-2`) SRE telemetry, PII leak containment, and 72-hour breach SLA automation** aligned with FERPA, IDEA, Ohio SB 29, ORC § 1347.12, and SDPC NDPA v1.0.
 
