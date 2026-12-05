@@ -1,6 +1,8 @@
+from compliance.postmortem_gen import build_postmortem
 from core.system_monitor import evaluate_slo
 from detections.drift_and_leak_guard import scan_payload
-from compliance.postmortem_gen import build_postmortem
+
+
 def test_500_synthetic_cases():
     for i in range(250):
         assert scan_payload(f"[STUDENT_{i}] IEP goal")["clean"]
